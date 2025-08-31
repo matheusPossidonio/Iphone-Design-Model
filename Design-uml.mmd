@@ -1,0 +1,38 @@
+classDiagram
+    class ReprodutorMusical {
+        +tocarMusica()
+        +pausarMusica()
+        +pararMusica()
+    }
+    <<interface>> ReprodutorMusical
+
+    class AparelhoTelefonico {
+        +ligar()
+        +atender()
+        +desligar()
+    }
+    <<interface>> AparelhoTelefonico
+
+    class NavegadorInternet {
+        +abrirPagina()
+        +atualizarPagina()
+        +fecharPagina()
+    }
+    <<interface>> NavegadorInternet
+
+    class IPhone {
+        -nenhumAtributo
+        +tocarMusica()
+        +pausarMusica()
+        +pararMusica()
+        +ligar()
+        +atender()
+        +desligar()
+        +abrirPagina()
+        +atualizarPagina()
+        +fecharPagina()
+    }
+
+    ReprodutorMusical <|.. IPhone
+    AparelhoTelefonico <|.. IPhone
+    NavegadorInternet <|.. IPhone
